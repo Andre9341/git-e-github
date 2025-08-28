@@ -61,6 +61,21 @@ Para comitar, faça o seguinte:
 
 Na tela de desenvolvimento digite:
 git commit -a - m "nome da comitação". Geralmente o nome da alteração realizada no arquivo. Dê o nome: "Primeiro Commit"
+AzureAD+AndréBarbiero@nootbook109 MINGW64 ~/Documents/CD (master)
+
+$ git commit -a -m "Primeiro commit"
+[master (root-commit) 71f5e30] Primeiro commit
+ 2 files changed, 68 insertions(+)
+ create mode 100644 Sou um arquivo.txt
+ create mode 100644 orientacoes.txt
+
+Caso apareça a mensagem: git config --global user.email "you@example.com" ....
+			 git config --global user.name "Your name"
+
+Digite o nome e e-mail de quem está realizando a alteração.
+
+git config --global user.email "Seu e-mail"
+git config --global user.name "Seu nome"
 
 
 
