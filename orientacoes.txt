@@ -61,7 +61,7 @@ Para comitar, faça o seguinte:
 
 Na tela de desenvolvimento digite:
 git commit -a - m "nome da comitação". Geralmente o nome da alteração realizada no arquivo. Dê o nome: "Primeiro Commit"
-AzureAD+AndréBarbiero@nootbook109 MINGW64 ~/Documents/CD (master)
+
 
 $ git commit -a -m "Primeiro commit"
 [master (root-commit) 71f5e30] Primeiro commit ====> 71f5e30 é o ID do commit, guarde isso
@@ -81,6 +81,10 @@ git config --global user.name "Seu nome" aperte enter
 Feito isso, rode o commit novamente: git commit -a - m "Primeiro commit"
 
 Analise o resultado
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+02 de setembro
+Parabéns você conseguiu fazer a configuração local. Vamos checar se estão sendo acompanhadas as alterações?
 
 
 
