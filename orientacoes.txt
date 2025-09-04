@@ -84,7 +84,49 @@ Analise o resultado
 
 XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 02 de setembro
+
+
 Parabéns você conseguiu fazer a configuração local. Vamos checar se estão sendo acompanhadas as alterações?
 
+1) Abra orientacoes.txt e escreva mais uma linha, por exemplo:
+Esta é uma alteração no arquivo para teste de versionamento.
 
+2) No Git Bash, digite:
+git status
+
+Ele vai mostrar algo assim:
+
+Changes not staged for commit:
+  modified: orientacoes.txt
+
+3) ara ver o que exatamente mudou dentro do arquivo:
+
+git diff
+
+Saída típica (exemplo):
+
++ Esta é uma alteração no arquivo para teste de versionamento.
+
+4) Fluxo para registrar essa alteração
+
+Se quiser guardar no histórico:
+
+git add orientacoes.txt
+git commit -m "Alteração no arquivo orientacoes.txt"
+
+5) Depois pode mostrar com:
+
+git log --oneline
+
+Analise o resultado
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+04 de setembro
+
+Mandar arquivos no github
+
+1) criar uma conta no git hub: github.com
+2) criar um repositório no github
+3) copiar a linha que informa o endereço do repositório: git remote add origin https://github.com/Andre9341/git-e-github.git
 

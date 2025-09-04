@@ -1,0 +1,63 @@
+#instalação do scipy
+
+!pip install scipy
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+#importação do Scipy
+import scipy
+from scipy import constants
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+#exemplo de constantes
+print(constants.c)   # velocidade da luz em m/s
+print(constants.g)   # aceleração da gravidade
+print(constants.pi)  # valor de π
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+#exercício pratico converter 2 metros em centímetros. Converta 2 metros em pés.
+
+from scipy.constants import foot  # 1 foot = 0.3048 m
+
+# valor em metros
+metros = 2  
+
+# conversão para centímetros
+centimetros = metros * 100  
+
+# conversão para pés
+pes = metros / foot  
+
+print(f"{metros} metros = {centimetros} cm")
+print(f"{metros} metros = {pes:.2f} pés")
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+# Importe a função convert_temperature de scipy.constants
+from scipy.constants import convert_temperature
+
+# Defina a função de conversão
+def celsius_para_fahrenheit_scipy(celsius):
+  """
+  Converte temperatura de Celsius para Fahrenheit usando scipy.constants.
+
+  Args:
+    celsius: A temperatura em graus Celsius.
+
+  Returns:
+    A temperatura convertida em graus Fahrenheit.
+  """
+  fahrenheit = convert_temperature(celsius, 'C', 'F')
+  return fahrenheit
+
+# --- Exemplo de uso ---
+# Defina uma temperatura em Celsius para converter
+temperatura_celsius = 30
+
+# Chame a função e armazene o resultado
+temperatura_fahrenheit = celsius_para_fahrenheit_scipy(temperatura_celsius)
+
+# Imprima o resultado de forma clara
+print(f"{temperatura_celsius}°C é igual a {temperatura_fahrenheit}°F")
