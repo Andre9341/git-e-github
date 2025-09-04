@@ -99,7 +99,7 @@ Ele vai mostrar algo assim:
 Changes not staged for commit:
   modified: orientacoes.txt
 
-3) ara ver o que exatamente mudou dentro do arquivo:
+3) Para ver o que exatamente mudou dentro do arquivo:
 
 git diff
 
