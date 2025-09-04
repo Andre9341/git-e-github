@@ -128,5 +128,14 @@ Mandar arquivos no github
 
 1) criar uma conta no git hub: github.com
 2) criar um repositório no github
-3) copiar a linha que informa o endereço do repositório: git remote add origin https://github.com/Andre9341/git-e-github.git
+3) copiar a linha que informa o endereço do repositório: git remote add origin https://github.com/Andre9341/git-e-github.git ====> cria o vínculo do git com o github
+4) colar na tela do git. SE NÃO DER ERRO É PORQUE DEU CERTO. Então, toda vez que alguem pedir o repositório, envie o endereço dele, no caso de nossa aula: https://github.com/Andre9341/git-e-github
+5) git push origin master
+6) Fazer a autenticação pelo browser seguindo as orientações
+7) Voltar para a página do seu repositório e veja o resultado, os arquivos do diretorio CD devem estar la.
+
+Como enviar as alterações para o github
+
+Faça a alteração no arquivo que está no seu diretorio
+
 
